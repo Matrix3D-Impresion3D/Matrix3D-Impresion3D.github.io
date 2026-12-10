@@ -1,5 +1,12 @@
 [
   {
+    "imagen": "img/Maqueta_PLA_Marqueta de Arquitectura.webp",
+    "titulo": "Marqueta de Arquitectura",
+    "material": "PLA",
+    "categoria": "Maquetas",
+    "colorCSS": "cyan"
+  },
+  {
     "imagen": "img/Diseno 3D_PETG_Secador Botella.webp",
     "titulo": "Secador Botella",
     "material": "PETG",
