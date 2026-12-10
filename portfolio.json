@@ -1,5 +1,19 @@
 [
   {
+    "imagen": "img/Maqueta_PLA_Marqueta de Arquitectura .webp",
+    "titulo": "Marqueta de Arquitectura",
+    "material": "PLA",
+    "categoria": "Maquetas",
+    "colorCSS": "cyan"
+  },
+  {
+    "imagen": "img/Maqueta_PLA_Marqueta de Arquitectura  .webp",
+    "titulo": "Marqueta de Arquitectura",
+    "material": "PLA",
+    "categoria": "Maquetas",
+    "colorCSS": "cyan"
+  },
+  {
     "imagen": "img/Maqueta_PLA_Marqueta de Arquitectura.webp",
     "titulo": "Marqueta de Arquitectura",
     "material": "PLA",
